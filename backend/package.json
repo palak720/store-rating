@@ -3,14 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "main": "src/server.js",
-  "type":"module",
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "db:init": "node src/scripts/initDb.js",
-    "db:seed": "node src/scripts/seedAdmin.js",
-  "build": "vite build"
-    
+    "db:seed": "node src/scripts/seedAdmin.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
